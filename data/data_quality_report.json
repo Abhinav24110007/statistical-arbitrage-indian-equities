@@ -1,0 +1,297 @@
+{
+  "requested_start_date": "2015-01-01",
+  "requested_end_date": "2025-12-31",
+  "actual_start_date": "2015-01-02",
+  "actual_end_date": "2025-12-30",
+  "reference_calendar_days": 2707,
+  "common_aligned_days": 2707,
+  "total_universe_tickers": 40,
+  "failed_downloads": [],
+  "dropped_for_missing_data": [],
+  "retained_tickers_count": 40,
+  "vix_missing_before_ffill": 16,
+  "max_missing_pct_threshold": 5.0,
+  "risk_free_proxy_annual_rate": 0.065,
+  "per_ticker_missing_report": {
+    "HDFCBANK.NS": {
+      "sector": "Financial Services",
+      "raw_rows": 2715,
+      "missing_on_ref_calendar": 0,
+      "missing_pct": 0.0,
+      "kept": true
+    },
+    "ICICIBANK.NS": {
+      "sector": "Financial Services",
+      "raw_rows": 2715,
+      "missing_on_ref_calendar": 0,
+      "missing_pct": 0.0,
+      "kept": true
+    },
+    "SBIN.NS": {
+      "sector": "Financial Services",
+      "raw_rows": 2715,
+      "missing_on_ref_calendar": 0,
+      "missing_pct": 0.0,
+      "kept": true
+    },
+    "KOTAKBANK.NS": {
+      "sector": "Financial Services",
+      "raw_rows": 2715,
+      "missing_on_ref_calendar": 0,
+      "missing_pct": 0.0,
+      "kept": true
+    },
+    "AXISBANK.NS": {
+      "sector": "Financial Services",
+      "raw_rows": 2715,
+      "missing_on_ref_calendar": 0,
+      "missing_pct": 0.0,
+      "kept": true
+    },
+    "INDUSINDBK.NS": {
+      "sector": "Financial Services",
+      "raw_rows": 2715,
+      "missing_on_ref_calendar": 0,
+      "missing_pct": 0.0,
+      "kept": true
+    },
+    "BAJFINANCE.NS": {
+      "sector": "Financial Services",
+      "raw_rows": 2715,
+      "missing_on_ref_calendar": 0,
+      "missing_pct": 0.0,
+      "kept": true
+    },
+    "TCS.NS": {
+      "sector": "IT",
+      "raw_rows": 2715,
+      "missing_on_ref_calendar": 0,
+      "missing_pct": 0.0,
+      "kept": true
+    },
+    "INFY.NS": {
+      "sector": "IT",
+      "raw_rows": 2715,
+      "missing_on_ref_calendar": 0,
+      "missing_pct": 0.0,
+      "kept": true
+    },
+    "WIPRO.NS": {
+      "sector": "IT",
+      "raw_rows": 2715,
+      "missing_on_ref_calendar": 0,
+      "missing_pct": 0.0,
+      "kept": true
+    },
+    "HCLTECH.NS": {
+      "sector": "IT",
+      "raw_rows": 2715,
+      "missing_on_ref_calendar": 0,
+      "missing_pct": 0.0,
+      "kept": true
+    },
+    "TECHM.NS": {
+      "sector": "IT",
+      "raw_rows": 2715,
+      "missing_on_ref_calendar": 0,
+      "missing_pct": 0.0,
+      "kept": true
+    },
+    "SUNPHARMA.NS": {
+      "sector": "Pharma",
+      "raw_rows": 2715,
+      "missing_on_ref_calendar": 0,
+      "missing_pct": 0.0,
+      "kept": true
+    },
+    "DRREDDY.NS": {
+      "sector": "Pharma",
+      "raw_rows": 2715,
+      "missing_on_ref_calendar": 0,
+      "missing_pct": 0.0,
+      "kept": true
+    },
+    "CIPLA.NS": {
+      "sector": "Pharma",
+      "raw_rows": 2715,
+      "missing_on_ref_calendar": 0,
+      "missing_pct": 0.0,
+      "kept": true
+    },
+    "DIVISLAB.NS": {
+      "sector": "Pharma",
+      "raw_rows": 2715,
+      "missing_on_ref_calendar": 0,
+      "missing_pct": 0.0,
+      "kept": true
+    },
+    "APOLLOHOSP.NS": {
+      "sector": "Pharma",
+      "raw_rows": 2715,
+      "missing_on_ref_calendar": 0,
+      "missing_pct": 0.0,
+      "kept": true
+    },
+    "TATASTEEL.NS": {
+      "sector": "Metals",
+      "raw_rows": 2715,
+      "missing_on_ref_calendar": 0,
+      "missing_pct": 0.0,
+      "kept": true
+    },
+    "JSWSTEEL.NS": {
+      "sector": "Metals",
+      "raw_rows": 2715,
+      "missing_on_ref_calendar": 0,
+      "missing_pct": 0.0,
+      "kept": true
+    },
+    "HINDALCO.NS": {
+      "sector": "Metals",
+      "raw_rows": 2715,
+      "missing_on_ref_calendar": 0,
+      "missing_pct": 0.0,
+      "kept": true
+    },
+    "COALINDIA.NS": {
+      "sector": "Metals",
+      "raw_rows": 2715,
+      "missing_on_ref_calendar": 0,
+      "missing_pct": 0.0,
+      "kept": true
+    },
+    "MARUTI.NS": {
+      "sector": "Auto",
+      "raw_rows": 2715,
+      "missing_on_ref_calendar": 0,
+      "missing_pct": 0.0,
+      "kept": true
+    },
+    "M&M.NS": {
+      "sector": "Auto",
+      "raw_rows": 2715,
+      "missing_on_ref_calendar": 0,
+      "missing_pct": 0.0,
+      "kept": true
+    },
+    "BAJAJ-AUTO.NS": {
+      "sector": "Auto",
+      "raw_rows": 2715,
+      "missing_on_ref_calendar": 0,
+      "missing_pct": 0.0,
+      "kept": true
+    },
+    "EICHERMOT.NS": {
+      "sector": "Auto",
+      "raw_rows": 2715,
+      "missing_on_ref_calendar": 0,
+      "missing_pct": 0.0,
+      "kept": true
+    },
+    "HEROMOTOCO.NS": {
+      "sector": "Auto",
+      "raw_rows": 2715,
+      "missing_on_ref_calendar": 0,
+      "missing_pct": 0.0,
+      "kept": true
+    },
+    "HINDUNILVR.NS": {
+      "sector": "FMCG",
+      "raw_rows": 2715,
+      "missing_on_ref_calendar": 0,
+      "missing_pct": 0.0,
+      "kept": true
+    },
+    "ITC.NS": {
+      "sector": "FMCG",
+      "raw_rows": 2715,
+      "missing_on_ref_calendar": 0,
+      "missing_pct": 0.0,
+      "kept": true
+    },
+    "NESTLEIND.NS": {
+      "sector": "FMCG",
+      "raw_rows": 2715,
+      "missing_on_ref_calendar": 0,
+      "missing_pct": 0.0,
+      "kept": true
+    },
+    "BRITANNIA.NS": {
+      "sector": "FMCG",
+      "raw_rows": 2715,
+      "missing_on_ref_calendar": 0,
+      "missing_pct": 0.0,
+      "kept": true
+    },
+    "TATACONSUM.NS": {
+      "sector": "FMCG",
+      "raw_rows": 2715,
+      "missing_on_ref_calendar": 0,
+      "missing_pct": 0.0,
+      "kept": true
+    },
+    "RELIANCE.NS": {
+      "sector": "Energy",
+      "raw_rows": 2715,
+      "missing_on_ref_calendar": 0,
+      "missing_pct": 0.0,
+      "kept": true
+    },
+    "ONGC.NS": {
+      "sector": "Energy",
+      "raw_rows": 2715,
+      "missing_on_ref_calendar": 0,
+      "missing_pct": 0.0,
+      "kept": true
+    },
+    "BPCL.NS": {
+      "sector": "Energy",
+      "raw_rows": 2715,
+      "missing_on_ref_calendar": 0,
+      "missing_pct": 0.0,
+      "kept": true
+    },
+    "NTPC.NS": {
+      "sector": "Energy",
+      "raw_rows": 2715,
+      "missing_on_ref_calendar": 0,
+      "missing_pct": 0.0,
+      "kept": true
+    },
+    "POWERGRID.NS": {
+      "sector": "Energy",
+      "raw_rows": 2715,
+      "missing_on_ref_calendar": 0,
+      "missing_pct": 0.0,
+      "kept": true
+    },
+    "ULTRACEMCO.NS": {
+      "sector": "Cement & Infra",
+      "raw_rows": 2715,
+      "missing_on_ref_calendar": 0,
+      "missing_pct": 0.0,
+      "kept": true
+    },
+    "GRASIM.NS": {
+      "sector": "Cement & Infra",
+      "raw_rows": 2715,
+      "missing_on_ref_calendar": 0,
+      "missing_pct": 0.0,
+      "kept": true
+    },
+    "LT.NS": {
+      "sector": "Cement & Infra",
+      "raw_rows": 2715,
+      "missing_on_ref_calendar": 0,
+      "missing_pct": 0.0,
+      "kept": true
+    },
+    "ADANIPORTS.NS": {
+      "sector": "Cement & Infra",
+      "raw_rows": 2715,
+      "missing_on_ref_calendar": 0,
+      "missing_pct": 0.0,
+      "kept": true
+    }
+  }
+}

@@ -1,0 +1,9 @@
+regime_type,regime,days,sharpe,ann_return,ann_vol
+vix_regime,High,756,-1.31,-1.2,5.72
+vix_regime,Low,1052,-2.182,-0.96,3.33
+vix_regime,Medium,839,-1.338,1.16,3.84
+bull_bear_regime,Bear,553,-1.645,-3.19,5.77
+bull_bear_regime,Bull,1954,-1.698,-0.08,3.76
+realized_vol_regime,High,803,-1.429,-1.72,5.61
+realized_vol_regime,Low,1032,-2.12,-1.2,3.54
+realized_vol_regime,Medium,792,-1.145,2.12,3.65

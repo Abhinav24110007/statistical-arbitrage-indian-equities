@@ -1,0 +1,10 @@
+test,value,sharpe,cagr
+commission_bps,0.0,-1.322,0.61
+commission_bps,5.0,-1.444,0.08
+commission_bps,10.0,-1.566,-0.44
+commission_bps,15.0,-1.687,-0.96
+commission_bps,20.0,-1.808,-1.48
+commission_bps,30.0,-2.046,-2.51
+exec_delay_days,0.0,-1.508,-0.16
+exec_delay_days,1.0,-1.566,-0.44
+exec_delay_days,2.0,-1.412,0.06

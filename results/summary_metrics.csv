@@ -1,0 +1,9 @@
+experiment,configuration,cagr_pct,ann_return_pct,ann_vol_pct,sharpe_vs_rf,max_drawdown_pct,win_rate_pct,profit_factor
+Exp 1: Baseline (Best Pair),HDFCBANK_KOTAKBANK (W=60),1.35,1.59,6.98,-0.674,-12.91,71.19,1.74
+Exp 1: Baseline (Portfolio),Equal-Weight 6 Pairs (W=60),-0.44,-0.35,4.24,-1.566,-25.24,,,
+Exp 3: Window Sensitivity,Equal-Weight (W=252),1.73,,3.97,-1.136,-12.45,,,
+Exp 4: Market Regime,Medium India VIX,,1.16,3.84,-1.338,,,,
+Exp 4: Market Regime,Medium Realized Vol,,2.12,3.65,-1.145,,,,
+Exp 5: Cost Stress Test,0 bps Commission (W=60),0.61,,,-1.322,,,,
+Exp 6: In-Sample,2015-2020 (W=60),-1.83,-1.74,4.73,-1.698,-20.40,,,
+Exp 6: Out-of-Sample,2021-2025 (W=60),1.25,1.30,3.58,-1.396,-6.73,,,
